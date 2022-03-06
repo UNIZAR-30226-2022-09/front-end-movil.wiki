@@ -1,0 +1,1 @@
+* Color principal (verde): RGBO(68, 114, 88)
