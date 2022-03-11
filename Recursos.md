@@ -12,4 +12,6 @@ Recursos útiles para crear la aplicación:
 
 * Explicación (larga) de lo que es provider => https://www.youtube.com/watch?v=-KX2rH0qdKA
 
+* Como usar el tabBar: https://www.youtube.com/watch?v=m_MXkSKz_F8
+
 * Curso de Udemy => https://www.udemy.com/course/flutter-ios-android-fernando-herrera/
